@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HabitFlow Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-blur"></div>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-top">
+      <h1>Habitica</h1>
+      <button id="themeToggle">🌙</button>
+    </div>
+    <p class="subtitle">Consistency builds champions.</p>
+  </header>
+
+  <!-- ADD HABIT -->
+  <div class="add-habit">
+    <input type="text" id="habitInput" placeholder="Habit name">
+    <input type="number" id="habitGoal" placeholder="Weekly goal">
+    <button id="addHabitBtn">Add Habit</button>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div class="dashboard">
+    <div class="stat-card">
+      <h4>Total Habits</h4>
+      <p id="totalHabits">0</p>
+    </div>
+    <div class="stat-card">
+      <h4>Completed Today</h4>
+      <p id="completedToday">0</p>
+    </div>
+    <div class="stat-card">
+      <h4>Success Rate</h4>
+      <p id="successRate">0%</p>
+    </div>
+  </div>
+
+  <!-- WEEKLY ANALYTICS -->
+  <div class="stat-card chart-section">
+    <h4>Weekly Analytics</h4>
+    <canvas id="progressChart"></canvas>
+  </div>
+
+  <!-- HABIT LIST -->
+  <div id="habitList" class="habit-list"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
